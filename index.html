@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web</title>
+
+    <!-- Bootstrap 5 mediante CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Estilos CSS3 personalizados -->
+    <style>
+        :root {
+            --color-principal: #1e3a8a;
+            --color-oscuro: #172554;
+            --color-claro: #eff6ff;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #1f2937;
+        }
+
+        .encabezado-proyecto {
+            background: linear-gradient(135deg, var(--color-principal), var(--color-oscuro));
+            color: #ffffff;
+            padding: 30px 0;
+            letter-spacing: 1px;
+        }
+
+        .barra-navegacion {
+            background-color: var(--color-oscuro);
+        }
+
+        .seccion-inicio {
+            background-color: var(--color-claro);
+            border-left: 6px solid var(--color-principal);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .titulo-seccion {
+            color: var(--color-principal);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .imagen-redondeada {
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .tarjeta-servicio {
+            border: 1px solid #dbeafe;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .tarjeta-servicio:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+        }
+
+        .btn-principal {
+            background-color: var(--color-principal);
+            border-color: var(--color-principal);
+            color: #ffffff;
+        }
+
+        .btn-principal:hover {
+            background-color: var(--color-oscuro);
+            border-color: var(--color-oscuro);
+            color: #ffffff;
+        }
+
+        .panel-lateral {
+            background-color: var(--color-claro);
+            border: 1px solid #bfdbfe;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .pie-pagina {
+            background-color: var(--color-oscuro);
+            color: #ffffff;
+        }
+
+        /* Media query para pantallas pequeñas */
+        @media (max-width: 768px) {
+            .encabezado-proyecto h1 {
+                font-size: 1.6rem;
+            }
+
+            .seccion-inicio {
+                text-align: center;
+            }
+
+            .botones-contacto .btn {
+                display: block;
+                width: 100%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="encabezado-proyecto text-center">
+        <h1>Desarrollo Web</h1>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">Desarrollo Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <div class="row">
+
+            <main class="col-lg-9">
+
+                <section id="inicio" class="seccion-inicio p-3 m-3 text-center">
+                    <h2 class="titulo-seccion">Inicio</h2>
+                    <p>Bienvenido a Desarrollo Web, un emprendimiento que ayuda a pequeños negocios y estudiantes a tener presencia en internet. Aquí encontrarás información sobre quiénes somos, los servicios que ofrecemos y cómo contactarnos.</p>
+                    <a href="#servicios" class="btn btn-principal btn-lg m-2">Ver servicios</a>
+                    <a href="#contacto" class="btn btn-outline-primary btn-lg m-2">Contáctanos</a>
+                </section>
+
+                <section id="quienes-somos" class="p-3 m-3">
+                    <h2 class="titulo-seccion text-center">Quiénes Somos</h2>
+                    <article class="row align-items-center">
+                        <div class="col-md-7">
+                            <p>Desarrollo Web es un proyecto creado para acercar la tecnología a emprendedores, comerciantes y estudiantes que necesitan una página web clara, rápida y fácil de usar. Nacimos con la idea de que tener presencia en internet ya no es un lujo, sino una necesidad para cualquier negocio que quiera darse a conocer y llegar a más clientes. Trabajamos con HTML5, buenas prácticas de estructura y diseño sencillo, para que cada sitio sea ordenado y fácil de entender. Además, acompañamos a nuestros clientes durante todo el proceso, desde la primera idea hasta la publicación del sitio, explicando cada paso con un lenguaje cercano y sin tecnicismos innecesarios.</p>
+                        </div>
+                        <div class="col-md-5 text-center">
+                            <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSKYZVxLtFdZ_DGMy18Lrdk6qfWD-TqhACTuEMf21axLYGhSYMH-Rab4hDeUh3xvET5bKCxPZOFK18aBrg" alt="Imagen representativa del proyecto Desarrollo Web" class="img-fluid imagen-redondeada">
+                        </div>
+                    </article>
+                </section>
+
+                <section id="servicios" class="p-3 m-3">
+                    <h2 class="titulo-seccion text-center">Servicios</h2>
+                    <div class="row g-3">
+                        <div class="col-md-6 col-xl-4">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Páginas web</h5>
+                                    <p class="card-text">Creación de páginas web informativas con HTML5.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Diseño de sitios</h5>
+                                    <p class="card-text">Diseño de sitios para emprendimientos y pequeños negocios.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Publicación en GitHub</h5>
+                                    <p class="card-text">Publicación de proyectos web en GitHub.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-6">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Asesoría</h5>
+                                    <p class="card-text">Asesoría y tutoriales para estudiantes de desarrollo web.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 col-xl-6">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Mantenimiento</h5>
+                                    <p class="card-text">Mantenimiento y actualización de sitios existentes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contacto" class="p-3 m-3">
+                    <h2 class="titulo-seccion text-center">Contacto</h2>
+                    <p>Correo electrónico: <a href="mailto:contacto@desarrolloweb.com">contacto@desarrolloweb.com</a></p>
+                    <p>Teléfono: +593 99 999 9999</p>
+                    <p>Dirección: Guayaquil, Ecuador</p>
+
+                    <div class="botones-contacto mb-4">
+                        <a href="mailto:contacto@desarrolloweb.com" class="btn btn-principal me-2">Correo</a>
+                        <a href="https://www.facebook.com/" target="_blank" class="btn btn-outline-primary me-2">Facebook</a>
+                        <a href="https://www.instagram.com/" target="_blank" class="btn btn-outline-danger me-2">Instagram</a>
+                        <a href="https://github.com/" target="_blank" class="btn btn-outline-dark me-2">GitHub</a>
+                        <a href="https://www.google.com/maps/place/Guayaquil,+Ecuador" target="_blank" class="btn btn-outline-success">Ubicación</a>
+                    </div>
+
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@ejemplo.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" name="asunto" placeholder="Asunto del mensaje">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-principal">Enviar mensaje</button>
+                    </form>
+                </section>
+
+                <section id="video" class="p-3 m-3">
+                    <h2 class="titulo-seccion text-center">Video relacionado</h2>
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/LcJxR-rt5f4" title="HTML Semántico: Qué Es y Cómo Usar Etiquetas Semánticas" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </section>
+
+            </main>
+
+            <aside class="col-lg-3">
+                <div class="panel-lateral p-3 m-3">
+                    <h3 class="h5 titulo-seccion">Información útil</h3>
+                    <p>Horario de atención: lunes a viernes, de 08:00 a 17:00.</p>
+                    <p>Promoción: primera consulta gratuita para nuevos clientes.</p>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <footer class="pie-pagina text-center p-3">
+        <p class="mb-0">Cesar Garcia Cuero | Desarrollo de Aplicaciones Web | 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
